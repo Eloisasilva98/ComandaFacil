@@ -38,7 +38,7 @@ O **ComandaFácil** é um sistema de ponto de venda voltado para pequenos estabe
 
 | Tela inicial | Métricas |
 |:---:|:---:|
-| ![Tela inicial](Imagens/tela_princial_comandas.png) | ![Comandas](Imagens/Imagens/tela_metricas.png) |
+| ![Tela inicial](Imagens/tela_princial_comandas.png) | ![Comandas](Imagens/tela_metricas.png) |
 
 | Perfil | Produtos |
 |:---:|:---:|

@@ -108,5 +108,3 @@ http://localhost:8080
 ```
 
 ---
-
-> ⚠️ **Atenção:** nunca suba sua senha real do banco de dados para o GitHub. No `application.properties`, deixe valores de exemplo (como `suasenha`) antes de fazer o `commit`.

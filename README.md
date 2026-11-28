@@ -47,7 +47,7 @@ O **ComandaFácil** é um sistema de ponto de venda voltado para pequenos estabe
 ## 🛠️ Tecnologias utilizadas
 
 - ☕ Java
-- 🍃 Spring Boot
+- 🍃 SpringBoot
 - 🌐 HTML
 - 🎨 CSS
 - ⚡ JavaScript

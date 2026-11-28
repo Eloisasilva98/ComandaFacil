@@ -1,4 +1,4 @@
-﻿# Comanda Fácil
+﻿# ComandaFácil
 
 ## Sobre o projeto
 
@@ -14,6 +14,16 @@ registrar pagamentos.
 - Acompanhamento do status dos pedidos.
 - Controle de estoque.
 - Visualização de métricas de vendas.
+
+  ## Tecnologias utilizadas
+
+- Java
+- Spring Boot
+- HTML
+- CSS
+- JavaScript
+- SQL Server
+- Maven
 
 ## Arquitetura do projeto
 

@@ -15,7 +15,7 @@
 <br>
 
 <!-- 🖼️ COLOQUE A IMAGEM PRINCIPAL DO PROJETO AQUI -->
-<img src="imagens/tela_principal_comandas.png" alt="Imagem do projeto ComandaFácil" width="800">
+<img src="Imagens/tela_principal_comandas.png" alt="Imagem do projeto ComandaFácil" width="800">
 
 </div>
 

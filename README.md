@@ -18,7 +18,7 @@ registrar pagamentos.
   ## Tecnologias utilizadas
 
 - Java
-- Spring Boot
+- SpringBoot
 - HTML
 - CSS
 - JavaScript

@@ -15,16 +15,6 @@ registrar pagamentos.
 - Controle de estoque.
 - Visualização de métricas de vendas.
 
-## Tecnologias utilizadas
-
-- Java
-- Spring Boot
-- HTML
-- CSS
-- JavaScript
-- SQL Server
-- Maven
-
 ## Arquitetura do projeto
 
 O projeto utiliza o padrão MVC (Model, View e Controller) e o padrão DAO (Data Access Object), com o objetivo de organizar o código e separar as responsabilidades da aplicação.
@@ -41,7 +31,3 @@ O projeto utiliza o padrão MVC (Model, View e Controller) e o padrão DAO (Data
 5. Acesse pelo navegador:
 
    `http://localhost:8080`
-
-## Objetivo acadêmico
-
-Este projeto foi desenvolvido para aplicar os conhecimentos adquiridos durante o curso de Análise e Desenvolvimento de Sistemas, envolvendo programação, banco de dados, arquitetura de software e integração entre front-end e back-end.
